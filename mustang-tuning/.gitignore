@@ -1,0 +1,5 @@
+# 這個 repo 可能是公開的：VIN、序號、原廠檔、tune 檔、原始 log 一律不進 git
+private/
+logs/
+*.exe
+*.msi
